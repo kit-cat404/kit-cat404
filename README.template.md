@@ -68,6 +68,18 @@ motto:    "break it to understand it — then harden it"
 
 ---
 
+## `$ projects --featured`
+
+<div align="center">
+  <a href="https://github.com/{{USERNAME}}/bughunt">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username={{USERNAME}}&repo=bughunt&hide_border=true&bg_color=0a0a0b&title_color=58c98a&icon_color=58a6ff&text_color=c9d1d9" alt="bughunt repo card" />
+  </a>
+</div>
+
+> **bughunt** — single-file, zero-dependency recon pipeline (`bh.py`) for bug bounty and authorized pentests: passive subdomain enum → DNS resolve → live probe → tech fingerprint → header audit → URL/param/JS-secret triage → JWT audit → GraphQL/OpenAPI/CORS/takeover checks → diff + history + scheduled watch → Markdown/HTML/PDF/SARIF reports.
+
+---
+
 ## `$ github --stats`
 
 <div align="center">

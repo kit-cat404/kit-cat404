@@ -80,6 +80,12 @@ $hasOrigin = (& git remote 2>$null) -contains "origin"
 if (-not $hasOrigin) {
     git remote add origin $remoteUrl
     Write-Host "[+] remote origin -> $remoteUrl" -ForegroundColor Green
+} else {
+    $currentUrl = (& git remote get-url origin 2>$null)
+    if ($currentUrl -ne $remoteUrl) {
+        git remote set-url origin $remoteUrl
+        Write-Host "[+] remote origin updated -> $remoteUrl" -ForegroundColor Green
+    }
 }
 
 if ($Push) {

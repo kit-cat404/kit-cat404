@@ -80,14 +80,14 @@
     <text x="140" y="130" class="mono" font-size="17" fill="#c9d1d9">cat ./identity.json</text>
 
     <!-- name -->
-    <text x="116" y="176" class="mono" font-size="42" font-weight="700" fill="url(#nameGrad)" filter="url(#soft)" letter-spacing="1">IRSYAD GANI</text>
+    <text x="116" y="176" class="mono" font-size="42" font-weight="700" fill="url(#nameGrad)" filter="url(#soft)" letter-spacing="1">KIT-CAT404</text>
 
     <!-- divider -->
     <rect x="116" y="194" width="420" height="2" rx="1" fill="url(#lineGrad)"/>
 
     <!-- roles -->
     <text x="116" y="226" class="mono" font-size="16" fill="#8b949e">
-      <tspan fill="#58a6ff">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#58c98a">"Security Researcher / Red Team / Automation"</tspan><tspan fill="#8b949e">,</tspan>
+      <tspan fill="#58a6ff">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#58c98a">"Bug Bounty Hunter / Security Researcher / Automation"</tspan><tspan fill="#8b949e">,</tspan>
     </text>
     <text x="116" y="252" class="mono" font-size="16" fill="#8b949e">
       <tspan fill="#58a6ff">"status"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6c07b">"building, breaking, hardening"</tspan>
