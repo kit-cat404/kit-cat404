@@ -27,32 +27,31 @@ scope:  bug bounty, authorized pentest work
 
 ---
 
-## `$ github --stats`
+## `$ projects --featured`
 
 <div align="center">
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="./assets/repo-bughunt.svg" alt="bughunt — bug hunter lite toolkit" width="100%" />
+  </a>
 
-<a href="https://github.com/kit-cat404">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="Profile Summary" />
-</a>
-
-<a href="https://github.com/kit-cat404">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/kit-cat404?tab=repositories">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="Repos per Language" />
-</a>
-
-<br/>
-
-<a href="https://github.com/kit-cat404">
-  <img src="https://streak-stats.demolab.com?user=kit-cat404&hide_border=true&background=0A0A0B&ring=58C98A&fire=58A6FF&currStreakLabel=58C98A&sideLabels=c9d1d9&dates=6b7280&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
-</a>
-
-<br/>
-
-<img src="https://github-trophies.vercel.app/?username=kit-cat404&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
-
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/stars/kit-cat404/bughunt?style=flat-square&logo=github&label=stars&color=58c98a" alt="stars" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/kit-cat404/bughunt?style=flat-square&color=58a6ff" alt="license" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/languages/top/kit-cat404/bughunt?style=flat-square&color=e6c07b" alt="top language" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt/commits/main">
+    <img src="https://img.shields.io/github/last-commit/kit-cat404/bughunt?style=flat-square&color=b388ff" alt="last commit" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/repo-size/kit-cat404/bughunt?style=flat-square&color=8b949e" alt="repo size" />
+  </a>
 </div>
+
+> **bughunt** — single-file, zero-dependency recon pipeline (`bh.py`) for bug bounty and authorized pentests: passive subdomain enum → DNS resolve → live probe → tech fingerprint → header audit → URL/param/JS-secret triage → JWT audit → GraphQL/OpenAPI/CORS/takeover checks → diff + history + scheduled watch → Markdown/HTML/PDF/SARIF reports.
 
 ---
 
