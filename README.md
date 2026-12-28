@@ -17,19 +17,12 @@
 ## `$ whoami`
 
 ```yaml
-name:     kit-cat404
-role:     Bug Bounty Hunter / Security Researcher / Automation
-location: Indonesia
-focus:    [ security research, red teaming, automation, reverse engineering ]
-motto:    "break it to understand it — then harden it"
+name:   kit-cat404
+role:   Bug Bounty Hunter / Recon Automation
+focus:  [ bug bounty, recon automation, web security, python tooling ]
 ```
 
-Bug bounty hunter and security researcher. I build zero-dependency recon tooling like bh.py (bughunt) and automate the boring parts of hunting: subdomain recon, fingerprinting, secret scanning, and report generation.
-
-- 🔭 Currently building tools that automate the boring parts of security work
-- 🌱 Exploring exploit development, API reverse engineering, and detection engineering
-- 🛠️ I turn manual, repetitive workflows into reliable scripts
-- ⚡ Fun fact: every "unbreakable" system is just untested
+I build zero-dependency recon tooling like `bh.py` (`bughunt`) — one Python file that takes a domain from passive subdomain discovery to a structured report: DNS resolve, live probe, tech fingerprint, header audit, URL/param triage, JS secret hunt, JWT audit, diff + history, and Markdown/HTML/PDF/SARIF export.
 
 ---
 

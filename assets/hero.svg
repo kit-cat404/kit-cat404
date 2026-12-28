@@ -87,7 +87,7 @@
 
     <!-- roles -->
     <text x="116" y="226" class="mono" font-size="16" fill="#8b949e">
-      <tspan fill="#58a6ff">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#58c98a">"Bug Bounty Hunter / Security Researcher / Automation"</tspan><tspan fill="#8b949e">,</tspan>
+      <tspan fill="#58a6ff">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#58c98a">"Bug Bounty Hunter / Recon Automation"</tspan><tspan fill="#8b949e">,</tspan>
     </text>
     <text x="116" y="252" class="mono" font-size="16" fill="#8b949e">
       <tspan fill="#58a6ff">"status"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#e6c07b">"building, breaking, hardening"</tspan>
