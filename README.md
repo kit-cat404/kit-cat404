@@ -98,14 +98,10 @@ Bug bounty hunter and security researcher. I build zero-dependency recon tooling
 
 ---
 
-## `$ contributions --snake`
+## `$ contributions --3d`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kit-cat404/kit-cat404/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kit-cat404/kit-cat404/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/kit-cat404/kit-cat404/output/github-snake.svg" width="100%" />
-  </picture>
+  <img alt="GitHub 3D contribution calendar" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
 </div>
 
 ---
