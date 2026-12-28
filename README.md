@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="kit-cat404 — Bug Bounty Hunter / Security Researcher / Automation" width="100%" />
+  <img src="./assets/hero.svg" alt="kit-cat404" width="100%" />
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58C98A&center=true&vCenter=true&width=660&lines=Bug%20Bounty%20Hunter;Recon%20Automation;Python%20Tooling;Security%20Researcher;Always%20Learning)](https://github.com/kit-cat404)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58C98A&center=true&vCenter=true&width=660&lines=bh.py%20%E2%80%94%20Bug%20Hunter%20Lite%20Toolkit;single-file%20zero-dependency%20recon%20pipeline;Python%203.9%2B;bughunt%20%28MIT%29)](https://github.com/kit-cat404)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kit-cat404&label=profile%20views&color=58c98a&style=flat-square)](https://github.com/kit-cat404)
 [![Followers](https://img.shields.io/github/followers/kit-cat404?label=followers&logo=github&color=58a6ff&style=flat-square)](https://github.com/kit-cat404?tab=followers)
@@ -18,11 +18,12 @@
 
 ```yaml
 name:   kit-cat404
-role:   Bug Bounty Hunter / Recon Automation
-focus:  [ bug bounty, recon automation, web security, python tooling ]
+repo:   bughunt (bh.py) — Bug Hunter Lite Toolkit
+stack:  Python 3.9+ · zero dependencies · MIT
+scope:  bug bounty, authorized pentest work
 ```
 
-I build zero-dependency recon tooling like `bh.py` (`bughunt`) — one Python file that takes a domain from passive subdomain discovery to a structured report: DNS resolve, live probe, tech fingerprint, header audit, URL/param triage, JS secret hunt, JWT audit, diff + history, and Markdown/HTML/PDF/SARIF export.
+`bughunt` (`bh.py`) is a single-file, zero-dependency recon pipeline — one Python file that takes a domain from passive subdomain discovery to a structured report: DNS resolve, live probe, tech fingerprint, header audit, URL/param triage, JS secret hunt, JWT audit, diff + history, and Markdown/HTML/PDF/SARIF export.
 
 ---
 
@@ -105,10 +106,4 @@ I build zero-dependency recon tooling like `bh.py` (`bughunt`) — one Python fi
 
 [![GitHub](https://img.shields.io/badge/GitHub-kit-cat404-0a0a0b?style=for-the-badge&logo=github&logoColor=c9d1d9)](https://github.com/kit-cat404)
 
-</div>
-
----
-
-<div align="center">
-  <sub><code>// hack the planet — responsibly</code></sub>
 </div>
