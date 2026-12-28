@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Irsyad Gani — Security Researcher Â· Red Team Â· Automation" width="100%" />
+  <img src="./assets/hero.svg" alt="Irsyad Gani — Security Researcher / Red Team / Automation" width="100%" />
 </div>
 
 <div align="center">
@@ -18,7 +18,7 @@
 
 ```yaml
 name:     Irsyad Gani
-role:     Security Researcher Â· Red Team Â· Automation
+role:     Security Researcher / Red Team / Automation
 location: Indonesia
 focus:    [ security research, red teaming, automation, reverse engineering ]
 motto:    "break it to understand it — then harden it"

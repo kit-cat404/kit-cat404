@@ -11,7 +11,7 @@
 param(
     [string]$Username = "Irsyad41",
     [string]$Name     = "Irsyad Gani",
-    [string]$Role     = "Security Researcher · Red Team · Automation",
+    [string]$Role     = "Security Researcher / Red Team / Automation",
     [string]$Bio      = "Security researcher and builder. I break systems to understand them, then automate the boring parts and write down how to defend against what I find.",
     [string]$Email    = "",
     [string]$Typing   = "Security Researcher;Red Team;Automation & Bot Developer;Reverse Engineer;Always Learning",
@@ -48,6 +48,17 @@ $readme = $readme.Replace("{{USERNAME}}", $Username)
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 [System.IO.File]::WriteAllText($readmePath, $readme, $utf8NoBom)
 Write-Host "[+] README.md written ($($readme.Length) chars) for user: $Username" -ForegroundColor Green
+
+# Keep the hero banner in sync with -Name / -Role
+$heroPath = Join-Path $Root "assets\hero.svg"
+if (Test-Path $heroPath) {
+    $hero = [System.IO.File]::ReadAllText($heroPath, [System.Text.Encoding]::UTF8)
+    $upperName = $Name.ToUpperInvariant()
+    $hero = [regex]::Replace($hero, '(letter-spacing="1">)[^<]*(</text>)', { param($m) $m.Groups[1].Value + $upperName + $m.Groups[2].Value })
+    $hero = [regex]::Replace($hero, '(<tspan fill="#58c98a">")[^<]*("</tspan>)', { param($m) $m.Groups[1].Value + $Role + $m.Groups[2].Value })
+    [System.IO.File]::WriteAllText($heroPath, $hero, $utf8NoBom)
+    Write-Host "[+] assets/hero.svg synced" -ForegroundColor Green
+}
 
 if (-not (Test-Path (Join-Path $Root ".git"))) {
     git init -q
