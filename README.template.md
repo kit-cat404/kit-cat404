@@ -33,41 +33,6 @@ motto:    "break it to understand it — then harden it"
 
 ---
 
-## `$ stack --list`
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-0a0a0b?style=for-the-badge&logo=python&logoColor=58c98a)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0b?style=for-the-badge&logo=javascript&logoColor=e6c07b)
-![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0b?style=for-the-badge&logo=typescript&logoColor=58a6ff)
-![Go](https://img.shields.io/badge/Go-0a0a0b?style=for-the-badge&logo=go&logoColor=58a6ff)
-![Bash](https://img.shields.io/badge/Bash-0a0a0b?style=for-the-badge&logo=gnubash&logoColor=58c98a)
-![PHP](https://img.shields.io/badge/PHP-0a0a0b?style=for-the-badge&logo=php&logoColor=b388ff)
-
-**Security & Systems**
-
-![Linux](https://img.shields.io/badge/Linux-0a0a0b?style=for-the-badge&logo=linux&logoColor=c9d1d9)
-![Docker](https://img.shields.io/badge/Docker-0a0a0b?style=for-the-badge&logo=docker&logoColor=58a6ff)
-![Wireshark](https://img.shields.io/badge/Wireshark-0a0a0b?style=for-the-badge&logo=wireshark&logoColor=58a6ff)
-![Kali Linux](https://img.shields.io/badge/Kali-0a0a0b?style=for-the-badge&logo=kalilinux&logoColor=58c98a)
-![Git](https://img.shields.io/badge/Git-0a0a0b?style=for-the-badge&logo=git&logoColor=e2645f)
-![Nginx](https://img.shields.io/badge/Nginx-0a0a0b?style=for-the-badge&logo=nginx&logoColor=58c98a)
-
-**Web & Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-0a0a0b?style=for-the-badge&logo=nodedotjs&logoColor=58c98a)
-![React](https://img.shields.io/badge/React-0a0a0b?style=for-the-badge&logo=react&logoColor=58a6ff)
-![Next.js](https://img.shields.io/badge/Next.js-0a0a0b?style=for-the-badge&logo=nextdotjs&logoColor=c9d1d9)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0a0a0b?style=for-the-badge&logo=tailwindcss&logoColor=58a6ff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0b?style=for-the-badge&logo=postgresql&logoColor=58a6ff)
-![Redis](https://img.shields.io/badge/Redis-0a0a0b?style=for-the-badge&logo=redis&logoColor=e2645f)
-
-</div>
-
----
-
 ## `$ projects --featured`
 
 <div align="center">
