@@ -27,34 +27,6 @@ scope:  bug bounty, authorized pentest work
 
 ---
 
-## `$ projects --featured`
-
-<div align="center">
-  <a href="https://github.com/kit-cat404/bughunt">
-    <img src="./assets/repo-bughunt.svg" alt="bughunt — bug hunter lite toolkit" width="100%" />
-  </a>
-
-  <a href="https://github.com/kit-cat404/bughunt">
-    <img src="https://img.shields.io/github/stars/kit-cat404/bughunt?style=flat-square&logo=github&label=stars&color=58c98a" alt="stars" />
-  </a>
-  <a href="https://github.com/kit-cat404/bughunt/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/kit-cat404/bughunt?style=flat-square&color=58a6ff" alt="license" />
-  </a>
-  <a href="https://github.com/kit-cat404/bughunt">
-    <img src="https://img.shields.io/github/languages/top/kit-cat404/bughunt?style=flat-square&color=e6c07b" alt="top language" />
-  </a>
-  <a href="https://github.com/kit-cat404/bughunt/commits/main">
-    <img src="https://img.shields.io/github/last-commit/kit-cat404/bughunt?style=flat-square&color=b388ff" alt="last commit" />
-  </a>
-  <a href="https://github.com/kit-cat404/bughunt">
-    <img src="https://img.shields.io/github/repo-size/kit-cat404/bughunt?style=flat-square&color=8b949e" alt="repo size" />
-  </a>
-</div>
-
-> **bughunt** — single-file, zero-dependency recon pipeline (`bh.py`) for bug bounty and authorized pentests: passive subdomain enum → DNS resolve → live probe → tech fingerprint → header audit → URL/param/JS-secret triage → JWT audit → GraphQL/OpenAPI/CORS/takeover checks → diff + history + scheduled watch → Markdown/HTML/PDF/SARIF reports.
-
----
-
 ## `$ github --stats`
 
 <div align="center">
@@ -80,14 +52,6 @@ scope:  bug bounty, authorized pentest work
 
 <img src="https://github-trophies.vercel.app/?username=kit-cat404&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
 
-</div>
-
----
-
-## `$ activity --graph`
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kit-cat404&bg_color=0a0a0b&color=58c98a&line=58a6ff&point=c9d1d9&area=true&area_color=58c98a&hide_border=true&custom_title=Contribution%20Activity" alt="Activity Graph" width="100%" />
 </div>
 
 ---
