@@ -106,24 +106,11 @@ Bug bounty hunter and security researcher. I build zero-dependency recon tooling
 
 ---
 
-## `$ current_focus`
-
-```bash
-$ ./roadmap --now
-[>] exploit development & binary analysis
-[>] API reverse engineering + automation tooling
-[>] detection engineering & blue-team hardening
-[>] writing about what I break and how to fix it
-```
-
----
-
 ## `$ contact --links`
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-kit-cat404-0a0a0b?style=for-the-badge&logo=github&logoColor=c9d1d9)](https://github.com/kit-cat404)
-[![Email](https://img.shields.io/badge/Email-kit-cat404@users.noreply.github.com-0a0a0b?style=for-the-badge&logo=gmail&logoColor=e2645f)](mailto:kit-cat404@users.noreply.github.com)
 
 </div>
 
