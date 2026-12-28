@@ -72,7 +72,23 @@ Bug bounty hunter and security researcher. I build zero-dependency recon tooling
 
 <div align="center">
   <a href="https://github.com/kit-cat404/bughunt">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=kit-cat404&repo=bughunt&hide_border=true&bg_color=0a0a0b&title_color=58c98a&icon_color=58a6ff&text_color=c9d1d9" alt="bughunt repo card" />
+    <img src="./assets/repo-bughunt.svg" alt="bughunt — bug hunter lite toolkit" width="100%" />
+  </a>
+
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/stars/kit-cat404/bughunt?style=flat-square&logo=github&label=stars&color=58c98a" alt="stars" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/kit-cat404/bughunt?style=flat-square&color=58a6ff" alt="license" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/languages/top/kit-cat404/bughunt?style=flat-square&color=e6c07b" alt="top language" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt/commits/main">
+    <img src="https://img.shields.io/github/last-commit/kit-cat404/bughunt?style=flat-square&color=b388ff" alt="last commit" />
+  </a>
+  <a href="https://github.com/kit-cat404/bughunt">
+    <img src="https://img.shields.io/github/repo-size/kit-cat404/bughunt?style=flat-square&color=8b949e" alt="repo size" />
   </a>
 </div>
 
@@ -85,10 +101,14 @@ Bug bounty hunter and security researcher. I build zero-dependency recon tooling
 <div align="center">
 
 <a href="https://github.com/kit-cat404">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kit-cat404&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=58c98a&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="Profile Summary" />
 </a>
+
 <a href="https://github.com/kit-cat404">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kit-cat404&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&langs_count=8" alt="Top Languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/kit-cat404?tab=repositories">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kit-cat404&theme=github_dark&bg_color=0a0a0b&title_color=58c98a&text_color=c9d1d9&icon_color=58a6ff&border_color=1f232b" alt="Repos per Language" />
 </a>
 
 <br/>
@@ -99,7 +119,7 @@ Bug bounty hunter and security researcher. I build zero-dependency recon tooling
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=kit-cat404&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=kit-cat404&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies" />
 
 </div>
 

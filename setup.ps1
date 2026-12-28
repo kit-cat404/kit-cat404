@@ -9,12 +9,12 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$Username = "Irsyad41",
-    [string]$Name     = "Irsyad Gani",
-    [string]$Role     = "Security Researcher / Red Team / Automation",
-    [string]$Bio      = "Security researcher and builder. I break systems to understand them, then automate the boring parts and write down how to defend against what I find.",
-    [string]$Email    = "",
-    [string]$Typing   = "Security Researcher;Red Team;Automation & Bot Developer;Reverse Engineer;Always Learning",
+    [string]$Username = "kit-cat404",
+    [string]$Name     = "kit-cat404",
+    [string]$Role     = "Bug Bounty Hunter / Security Researcher / Automation",
+    [string]$Bio      = "Bug bounty hunter and security researcher. I build zero-dependency recon tooling like bh.py (bughunt) and automate the boring parts of hunting: subdomain recon, fingerprinting, secret scanning, and report generation.",
+    [string]$Email    = "kit-cat404@users.noreply.github.com",
+    [string]$Typing   = "Bug Bounty Hunter;Recon Automation;Python Tooling;Security Researcher;Always Learning",
     [switch]$Push
 )
 
